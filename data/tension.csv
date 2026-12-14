@@ -1,0 +1,589 @@
+board,angle,climb_name,date,logged_grade,displayed_grade,is_benchmark,tries,is_mirror,sessions_count,tries_total,is_repeat,is_ascent,comment
+tension,50,Big Iron,2026-08-17 00:00:00,nan,7a+/V7,True,2,False,1,2,False,False,nan
+tension,40,Pizza Box,2026-08-17 18:25:24,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,"Aw, shoot",2026-08-17 18:30:54,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,Frictionless,2026-08-17 18:35:29,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,ursula,2026-08-17 18:48:28,7a/V6,7a/V6,True,2,False,1,2,False,True,
+tension,40,Flapjack and Knuckles,2026-08-17 19:07:17,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,50,Keep It Lo,2026-08-17 19:16:41,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,50,Bring The Ruckus,2026-08-17 19:50:10,7a+/V7,7a+/V7,True,4,False,1,4,False,True,
+tension,50,Sports,2026-08-17 19:51:56,7a+/V7,7a+/V7,True,5,False,1,5,False,True,
+tension,40,Metallic Side,2026-08-17 20:17:27,4c/V0,4c/V0,True,1,False,1,1,False,True,
+tension,40,Shoulder Rust,2026-08-17 20:17:58,5a/V1,5a/V1,True,1,False,1,1,False,True,
+tension,40,Easy Pullin,2026-08-17 20:19:04,5a/V1,5a/V1,True,1,False,1,1,False,True,
+tension,40,Rooster,2026-08-17 20:20:14,5a/V1,5a/V1,True,1,False,1,1,False,True,
+tension,40,Black Sun Glinting,2026-08-17 20:21:13,5a/V1,5a/V1,True,1,False,1,1,False,True,
+tension,40,"Mate, Are You Warm?",2026-08-17 20:22:15,5b/V1,5b/V1,True,1,False,1,1,False,True,
+tension,40,Space Between V2,2026-08-17 20:24:20,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,40,Grapes From The Vine,2026-08-17 20:27:33,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,40,Lost In IKEA,2026-08-17 20:28:43,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,40,Chunky Gatorade,2026-08-17 20:29:01,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,40,Write This Way,2026-08-17 20:29:54,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Pour Cece,2026-08-17 20:31:16,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Perfect Pizza Party,2026-08-17 20:32:09,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Rocket To Venus,2026-08-17 20:34:25,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Lost Glove,2026-08-17 20:35:59,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,50,Galadriel,2026-08-17 20:42:53,7b/V8,7b/V8,True,3,False,1,3,False,True,
+tension,40,Nacho Mango,2026-08-19 18:30:26,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,40,Put It Up,2026-08-19 18:31:58,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,Great Debate,2026-08-19 19:23:08,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,Atoms for Peace,2026-08-22 00:00:00,nan,7c/V9,True,2,False,1,2,False,False,nan
+tension,40,Leave it for the eyes,2026-08-22 00:00:00,nan,7b/V8,True,1,False,1,1,False,False,nan
+tension,40,Bod Light,2026-08-22 09:32:10,7b/V8,7b/V8,True,1,False,1,1,False,True,
+tension,40,Tunnel Music,2026-08-22 09:35:25,7a+/V7,7a+/V7,True,1,False,1,1,False,True,
+tension,40,Owen’s Folley,2026-08-22 09:45:45,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,Impala,2026-08-22 10:17:23,7b+/V8,7b+/V8,True,4,False,1,4,False,True,
+tension,40,Feed the Soul,2026-08-22 10:36:42,7c/V9,7c/V9,True,6,False,1,6,False,True,
+tension,40,Photastic,2026-08-22 10:48:38,7a+/V7,7a+/V7,True,2,False,1,2,False,True,
+tension,40,Looking Through,2026-08-22 10:58:07,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,half liter of black cat,2026-08-22 11:18:22,6b+/V4,6b+/V4,False,1,False,1,1,False,True,
+tension,40,Smoothie Beggars,2026-08-22 11:26:42,6c/V5,6c+/V5,False,1,False,1,1,False,True,
+tension,40,Monty Cobra,2026-08-24 00:00:00,nan,7a+/V7,True,2,False,1,2,False,False,nan
+tension,40,Subtle Hostility,2026-08-24 00:00:00,nan,7b/V8,True,2,False,1,2,False,False,nan
+tension,40,Center Left,2026-08-24 18:57:23,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Bring The Ruckus,2026-08-24 19:00:21,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,Everybody’s lookin’ for somethin’,2026-08-24 19:09:07,7b/V8,7a+/V7,True,2,False,1,2,False,True,
+tension,40,matrix,2026-08-24 19:35:06,7b/V8,7b/V8,True,1,False,1,1,False,True,
+tension,40,Pinch of Salt,2026-08-24 19:44:18,6c+/V5,6c+/V5,True,2,False,1,2,False,True,
+tension,40,How Much Truffle?,2026-08-24 20:10:54,7b/V8,7a+/V7,True,1,False,1,1,False,True,"second and third move hard for 7a+, beautiful end sequence!"
+tension,40,Ants! Everywhere! Ants!,2026-08-24 20:21:06,7a/V6,7a/V6,True,3,False,1,3,False,True,quite hard
+tension,40,Space Between V1,2026-08-24 20:25:50,6a/V3,5b/V1,True,1,False,1,1,False,True,
+tension,40,ferb,2026-08-24 20:29:33,5b/V1,5b/V1,True,1,False,1,1,False,True,
+tension,40,Lightyears,2026-08-24 20:32:52,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,40,Mr Jack,2026-08-24 20:34:38,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,The Angry Tree,2026-08-24 20:37:03,6a+/V3,6a+/V3,True,1,False,1,1,False,True,
+tension,40,Leave it for the eyes,2026-08-26 00:00:00,nan,7b/V8,True,1,False,2,2,True,False,nan
+tension,40,Groovy,2026-08-26 00:00:00,nan,7b/V8,True,1,False,1,1,False,False,nan
+tension,40,Passionfruit,2026-08-26 00:00:00,nan,7a/V6,True,3,False,1,3,False,False,nan
+tension,40,Before It Began,2026-08-26 00:00:00,nan,7b/V8,True,1,False,1,1,False,False,nan
+tension,40,Monty Cobra,2026-08-26 00:00:00,nan,7a+/V7,True,1,False,2,3,True,False,nan
+tension,55,SHALLOW,2026-08-26 00:00:00,nan,7a/V6,True,1,False,1,1,False,False,nan
+tension,40,Raclette,2026-08-26 00:00:00,nan,7a+/V7,True,3,False,1,3,False,False,nan
+tension,40,Is There a Dawg in Here?,2026-08-26 18:59:37,6a+/V3,6a+/V3,True,1,False,1,1,False,True,
+tension,40,Doubloon,2026-08-26 19:03:03,7a+/V7,6c+/V5,True,2,False,1,2,False,True,
+tension,40,Press Release,2026-08-26 19:06:28,7a+/V7,7a+/V7,True,1,False,1,1,False,True,
+tension,40,sick bored ver.2,2026-08-26 19:27:58,7b/V8,7b/V8,True,3,False,1,3,False,True,
+tension,40,Space Between V5,2026-08-26 20:09:09,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,40,Wooden RiNo,2026-08-26 20:23:28,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,60,Green Beetle,2026-08-26 20:30:29,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,55,Cookie Monster,2026-08-26 20:33:04,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,50,Crocodile Dundee,2026-09-07 00:00:00,nan,6c+/V5,True,1,False,1,1,False,False,nan
+tension,40,RAGED,2026-09-07 00:00:00,nan,7b/V8,True,1,False,1,1,False,False,nan
+tension,40,Ancient Rites and Rituals,2026-09-07 00:00:00,nan,7b+/V8,True,1,False,1,1,False,False,nan
+tension,40,He Is Not An Artist,2026-09-07 18:27:53,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,40,Another 30 Minutes Vine Compilation,2026-09-07 18:37:49,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Tight Riches,2026-09-07 18:39:31,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Break Sh*t,2026-09-07 18:40:32,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Morning Ritual,2026-09-07 18:43:48,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,rattler,2026-09-07 18:47:13,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,Sorry I’m Late,2026-09-07 18:52:22,7a+/V7,7a+/V7,True,2,False,1,2,False,True,
+tension,40,Bod Light,2026-09-07 19:34:12,7b/V8,7b/V8,True,1,False,2,2,True,True,
+tension,40,crocs send,2026-09-07 20:19:03,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,fun sized larry,2026-09-10 00:00:00,nan,7a+/V7,True,2,False,1,2,False,False,nan
+tension,60,... sent me a bucket of poop,2026-09-10 00:00:00,nan,6b/V4,False,1,False,1,1,False,False,nan
+tension,60,Live Like It’s The Weekend,2026-09-10 00:00:00,nan,7a/V6,True,1,False,1,1,False,False,nan
+tension,40,RAGED,2026-09-10 00:00:00,nan,7b/V8,True,3,False,2,4,True,False,nan
+tension,40,Sweet Cheese Curds,2026-09-10 18:43:36,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,Champagne Problems,2026-09-10 18:45:59,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Trip Straight To The Grave,2026-09-10 18:47:36,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Mountain Mage,2026-09-10 18:52:32,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Sports,2026-09-10 19:07:26,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,40,Yellow,2026-09-10 19:17:16,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,40,Simple. Positive. Crimps.,2026-09-10 19:31:04,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,Fire Dancers,2026-09-10 19:32:17,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,firefighter,2026-09-10 19:35:48,7a+/V7,7a+/V7,True,1,False,1,1,False,True,
+tension,40,Ai Want Mori,2026-09-10 20:00:37,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,dang!,2026-09-10 20:15:28,7a+/V7,7a+/V7,True,2,False,1,2,False,True,
+tension,45,Nacho Mango,2026-09-10 20:31:34,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Papito de asada,2026-09-14 00:00:00,nan,7b+/V8,True,2,False,1,2,False,False,nan
+tension,40,RAGED,2026-09-14 00:00:00,nan,7b/V8,True,1,False,3,5,True,False,nan
+tension,45,Honey Honey,2026-09-14 00:00:00,nan,7b/V8,True,1,False,1,1,False,False,nan
+tension,45,Heritance,2026-09-14 00:00:00,nan,7b/V8,True,1,False,1,1,False,False,nan
+tension,45,Pizza Box,2026-09-14 18:40:23,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,45,Accordion,2026-09-14 18:42:52,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,45,Graveyard Lullabies,2026-09-14 18:45:16,6c/V5,6c/V5,True,1,False,1,1,False,True,hard?
+tension,45,Mauricio’s Got a Problem,2026-09-14 18:46:48,4a/V0,4a/V0,False,1,False,1,1,False,True,
+tension,45,For Stinky,2026-09-14 18:47:54,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,45,Hard Rock Cafe,2026-09-14 18:49:11,6a/V3,6a/V3,True,2,False,1,2,False,True,
+tension,45,Space Between V3,2026-09-14 18:58:42,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,45,Baby I’ve Got Your Money,2026-09-14 18:59:22,6a+/V3,6a+/V3,True,2,False,1,2,False,True,
+tension,45,Partial,2026-09-14 19:00:37,6a+/V3,6a+/V3,True,1,False,1,1,False,True,
+tension,45,Corn Flakes,2026-09-14 19:03:51,7a/V6,6c/V5,True,1,False,1,1,False,True,"what the hell?! thought easy warmup, was haaard. cool boulder tho, but morpho"
+tension,40,Big Classic Goo Pile,2026-09-14 20:37:25,7a/V6,7a/V6,True,2,False,1,2,False,True,
+tension,40,match made in heaven,2026-09-16 00:00:00,nan,7a+/V7,True,2,False,1,2,False,False,nan
+tension,40,Space Between V8,2026-09-16 00:00:00,nan,7b/V8,True,4,False,1,4,False,False,nan
+tension,40,RAGED,2026-09-16 00:00:00,nan,7b/V8,True,2,False,4,7,True,False,nan
+tension,40,not a move,2026-09-16 00:00:00,nan,6c+/V5,True,2,False,1,2,False,False,nan
+tension,40,Nora's Invention,2026-09-16 19:02:14,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Through the Tunnel,2026-09-16 19:03:01,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,can you hang,2026-09-16 19:04:42,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Beep Bop Boop,2026-09-16 19:10:58,6a+/V3,6a+/V3,True,1,False,1,1,False,True,
+tension,40,Crocodile Dundee,2026-09-16 19:13:07,6a+/V3,6a+/V3,True,1,False,1,1,False,True,
+tension,40,Greatsword,2026-09-16 19:21:12,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,Pelvic Sorcery,2026-09-16 19:31:49,7a/V6,7a/V6,True,2,False,1,2,False,True,
+tension,45,Heritance,2026-09-16 20:43:58,7b/V8,7b/V8,True,6,False,2,7,True,True,
+tension,45,torpedoed,2026-09-16 21:04:50,7a/V6,7a+/V7,True,1,False,1,1,False,True,
+tension,40,Subtle Hostility,2026-09-19 00:00:00,nan,7b/V8,True,4,False,2,6,True,False,nan
+tension,40,Papito de asada,2026-09-19 00:00:00,nan,7b+/V8,True,1,False,2,3,True,False,nan
+tension,40,Groovy,2026-09-19 00:00:00,nan,7b/V8,True,1,False,2,2,True,False,nan
+tension,40,Death To The Dimple,2026-09-19 00:00:00,nan,7b/V8,True,1,False,1,1,False,False,nan
+tension,40,Space Between V7,2026-09-19 00:00:00,nan,7a+/V7,True,3,False,1,3,False,False,nan
+tension,40,Marshmallow Dragon,2026-09-19 18:14:52,6a+/V3,6a+/V3,True,1,False,1,1,False,True,
+tension,40,It’s A Mid-West Alcohol,2026-09-19 18:16:19,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,tooth,2026-09-19 18:17:21,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,Footprints,2026-09-19 18:19:36,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,Accordion,2026-09-19 18:23:12,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Short Finger,2026-09-19 18:25:03,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Aura Storm,2026-09-19 18:29:17,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Authorized,2026-09-19 18:34:46,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,fun sized larry,2026-09-19 18:38:33,7a+/V7,7a+/V7,True,1,False,2,3,True,True,
+tension,40,Used,2026-09-19 19:52:58,7a+/V7,7a+/V7,True,1,False,1,1,False,True,
+tension,40,Passionfruit,2026-09-19 19:55:49,7a/V6,7a/V6,True,10,False,2,13,True,True,
+tension,40,Dance of the Pleiades,2026-09-19 20:00:32,7a+/V7,7a+/V7,True,6,False,1,6,False,True,
+tension,40,Death To The Dimple,2026-09-21 00:00:00,nan,7b/V8,True,5,False,2,6,True,False,nan
+tension,40,Can’t Wait My Turn,2026-09-21 00:00:00,nan,7b/V8,False,3,False,1,3,False,False,nan
+tension,40,Space Between V8,2026-09-21 00:00:00,nan,7b/V8,True,2,False,2,6,True,False,nan
+tension,40,Absentia,2026-09-21 00:00:00,nan,7a+/V7,True,3,False,1,3,False,False,nan
+tension,40,Claw Creature,2026-09-21 18:20:26,6a+/V3,6a+/V3,True,1,False,1,1,False,True,
+tension,40,The Where,2026-09-21 18:25:11,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,MoonBored,2026-09-21 18:33:35,6c+/V5,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Baby Got Track,2026-09-21 18:42:24,7a/V6,7a/V6,True,2,False,1,2,False,True,
+tension,40,LINiwinks,2026-09-21 18:48:12,7a+/V7,7a+/V7,True,1,False,1,1,False,True,
+tension,40,RAGED,2026-09-21 19:45:53,7c/V9,7b/V8,True,6,False,5,13,True,True,jumping to crimp insanely awesome
+tension,45,Hello Climber,2026-09-24 00:00:00,nan,7b+/V8,True,1,False,1,1,False,False,nan
+tension,40,Turning Black And White,2026-09-24 00:00:00,nan,7a/V6,True,3,False,1,3,False,False,nan
+tension,40,How the Pinch stole Christmas,2026-09-24 00:00:00,nan,6c/V5,False,1,False,1,1,False,False,nan
+tension,45,Roseé,2026-09-24 00:00:00,nan,7b/V8,True,4,False,1,4,False,False,nan
+tension,40,Is that a V0?,2026-09-24 00:00:00,nan,4c/V0,False,1,False,1,1,False,False,nan
+tension,40,happy 1989 tv release night,2026-09-24 18:27:30,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,Princess Peach,2026-09-24 18:28:09,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,COLD TOES,2026-09-24 18:29:10,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,forscore,2026-09-24 18:34:50,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Space Between V8,2026-09-24 19:33:33,7b/V8,7b/V8,True,11,False,3,17,True,True,
+tension,40,Max Repel,2026-09-24 19:47:07,7a+/V7,7a+/V7,True,1,False,1,1,False,True,
+tension,40,slide the show,2026-09-24 20:20:25,6c+/V5,6c+/V5,False,5,False,1,5,False,True,
+tension,30,Flagpole Sitta,2026-09-26 00:00:00,nan,7c/V9,False,3,False,1,3,False,False,nan
+tension,30,Shoulder Rust,2026-09-26 08:31:01,5a/V1,5a/V1,True,1,False,1,1,False,True,
+tension,30,Perfect Pizza Party,2026-09-26 08:32:43,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,30,Sammich's Warm Up Series: 3,2026-09-26 08:34:31,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,30,Morning Ritual,2026-09-26 08:36:03,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,30,Tight Riches,2026-09-26 08:37:28,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,30,Yah Ho!,2026-09-26 08:40:14,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,30,chicken schwarmup,2026-09-26 08:41:45,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,30,Brainwash,2026-09-26 08:44:23,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,30,Used,2026-09-26 08:46:18,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,35,Tell me ‘bout Love,2026-09-26 08:48:46,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,35,Up On Things,2026-09-26 08:50:35,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,35,SQUID,2026-09-26 08:53:46,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,35,Cuppa,2026-09-26 08:55:37,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,35,Devolution Revolution,2026-09-26 09:02:22,6c/V5,6c/V5,True,2,False,1,2,False,True,
+tension,35,In Spite of Ourselves,2026-09-26 09:06:04,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,New Gold,2026-09-26 09:10:21,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,40,Altus,2026-09-26 09:12:29,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,cold warm,2026-09-26 09:14:57,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Uncle Ben's Hummus,2026-09-26 09:18:05,6c+/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Pinch Mania,2026-09-26 09:20:07,6b+/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Mosquitoes of Kovoso,2026-09-26 09:30:42,6b+/V4,6b/V4,False,2,False,1,2,False,True,
+tension,40,One Feet,2026-09-26 09:32:11,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Hot cross buns,2026-09-26 09:35:02,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Numeral,2026-09-26 09:37:26,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Keep It Lo,2026-09-26 09:40:41,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Dragging,2026-09-26 09:45:43,6b+/V4,6b/V4,True,1,False,1,1,False,True,what
+tension,40,Pei,2026-09-26 09:48:01,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,Backward Pawn,2026-09-26 09:50:16,6c+/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Center Left,2026-09-26 09:56:05,6c/V5,6c/V5,True,1,False,2,2,True,True,
+tension,40,tooth,2026-09-26 09:59:18,6b/V4,6b/V4,True,1,False,2,2,True,True,
+tension,40,Lost Glove,2026-09-26 10:01:30,6b/V4,6b/V4,True,1,False,2,2,True,True,
+tension,40,Up On Things,2026-09-26 10:04:20,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Footprints,2026-09-26 10:06:55,6b/V4,6b/V4,True,1,False,2,2,True,True,
+tension,40,Impass,2026-09-26 10:13:09,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,30,"Aw, shoot",2026-09-26 10:52:01,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,30,Claw Creature,2026-09-26 10:53:39,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,30,Marshmallow Dragon,2026-09-26 10:56:09,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,30,New Gold,2026-09-26 10:57:28,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,30,The Where,2026-09-26 10:59:13,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,30,Blasted,2026-09-26 11:02:13,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,30,Authorized,2026-09-26 11:04:46,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,30,Catch me if you can,2026-09-26 11:08:02,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,30,Photastic,2026-09-26 11:10:41,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,30,temper shack,2026-09-26 11:13:14,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,30,Arugula,2026-09-26 11:17:33,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,30,bo$$ b!t¢h,2026-09-26 11:20:05,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,30,Mountain Mage,2026-09-26 11:30:05,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,30,Dance of the Pleiades,2026-09-26 11:31:42,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,30,the drunk florist,2026-09-26 11:52:58,7a+/V7,7a+/V7,False,1,False,1,1,False,True,
+tension,30,Starbs,2026-09-26 11:58:49,6c/V5,7a/V6,False,1,False,1,1,False,True,
+tension,40,Down Bad,2026-09-28 00:00:00,nan,7c/V9,True,1,False,1,1,False,False,nan
+tension,40,Captain Jack Sparrow,2026-09-28 00:00:00,nan,7b/V8,False,2,False,1,2,False,False,nan
+tension,40,Around The World,2026-09-28 00:00:00,nan,7a+/V7,True,1,False,1,1,False,False,nan
+tension,40,master splinter,2026-09-28 00:00:00,nan,7c/V9,False,2,False,1,2,False,False,nan
+tension,35,Coffee Cat,2026-09-28 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,35,TerMite,2026-09-28 00:00:00,nan,7b+/V8,True,1,False,1,1,False,False,nan
+tension,35,time 2 go,2026-09-28 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,I Wanna Be (Aidan Roberts),2026-09-28 00:00:00,nan,7b/V8,False,2,False,1,2,False,False,nan
+tension,40,Mediocre Italian Food,2026-09-28 18:17:31,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,40,Sweet Talk,2026-09-28 18:18:15,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,40,Hundreds of thousands,2026-09-28 18:18:57,4b/V0,4b/V0,False,1,False,1,1,False,True,
+tension,40,Sammich's Warm Up Series: 5,2026-09-28 18:19:42,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Rousing,2026-09-28 18:21:38,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,40,lane 4,2026-09-28 18:24:00,4a/V0,4a/V0,False,1,False,1,1,False,True,
+tension,40,Wool Socks,2026-09-28 18:25:40,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,40,Space Jump,2026-09-28 18:28:46,6c+/V5,6c+/V5,True,2,False,1,2,False,True,
+tension,40,You got pinched!,2026-09-28 18:31:03,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,40,safety spray,2026-09-28 18:34:54,6c+/V5,6c+/V5,True,2,False,1,2,False,True,
+tension,40,A Love Supreme,2026-09-28 18:43:11,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,KOKUŌ,2026-09-28 18:51:49,7a/V6,6c/V5,True,4,False,1,4,False,True,
+tension,40,CobbleTrobble,2026-09-28 19:20:06,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,50,Through the Tunnel,2026-09-28 20:01:54,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Big Wheel,2026-09-30 00:00:00,nan,6c/V5,True,1,False,1,1,False,False,nan
+tension,40,Turning Black And White,2026-09-30 00:00:00,nan,7a/V6,True,1,False,2,4,True,False,nan
+tension,40,Rip the Seam,2026-09-30 00:00:00,nan,7a/V6,True,1,False,1,1,False,False,nan
+tension,40,Is that a V0?,2026-09-30 18:44:08,5a/V1,4c/V0,False,1,False,2,2,True,True,
+tension,40,fat cats,2026-09-30 18:46:38,4a/V0,4c/V0,False,2,False,1,2,False,True,
+tension,40,Mozzarella,2026-09-30 18:47:22,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,40,can you hang,2026-09-30 18:52:53,6a/V3,6a/V3,True,1,False,2,2,True,True,
+tension,40,Princess Peach,2026-09-30 18:53:31,5c/V2,5c/V2,False,1,False,2,2,True,True,
+tension,40,pink starburst,2026-09-30 18:54:11,6a/V3,6a/V3,False,1,False,1,1,False,True,"skip last hold, awesome!"
+tension,40,backsheesh,2026-09-30 18:55:47,6c/V5,6b/V4,False,1,False,1,1,False,True,
+tension,40,How the Pinch stole Christmas,2026-09-30 18:57:08,6c/V5,6c/V5,False,1,False,2,2,True,True,
+tension,40,Linking,2026-09-30 19:02:10,7a/V6,7a/V6,True,2,False,1,2,False,True,
+tension,40,Thunderbolt Ascent,2026-09-30 19:15:46,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,Cold As Ice,2026-09-30 19:17:46,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,mozzarellas,2026-09-30 19:19:59,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Katie On Duty,2026-09-30 19:23:36,6c/V5,6c/V5,True,2,False,1,2,False,True,
+tension,40,Re-entry,2026-09-30 19:27:33,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Unknown Realm,2026-09-30 19:28:57,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,40,Probable,2026-09-30 19:34:35,6c+/V5,6c+/V5,True,2,False,1,2,False,True,
+tension,40,all too well,2026-09-30 19:35:32,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,40,It's physics!,2026-09-30 19:39:04,6c+/V5,6c+/V5,True,2,False,1,2,False,True,morpho
+tension,40,Heritance,2026-09-30 19:42:13,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,40,Turning Black And White,2026-10-03 00:00:00,nan,7a/V6,True,1,False,3,5,True,False,nan
+tension,40,Carly’s climb,2026-10-03 16:38:11,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,40,lane 3,2026-10-03 16:38:56,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,40,Narrow Opened Middleman,2026-10-03 16:39:49,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,The Gremlins Wrist,2026-10-03 16:41:13,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,Zinc,2026-10-03 16:42:20,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,Precipitating,2026-10-03 16:43:55,5b/V1,5c/V2,False,1,False,1,1,False,True,
+tension,40,ligne jaune,2026-10-03 16:45:00,5c/V2,6a/V3,False,1,False,1,1,False,True,
+tension,40,Step and Turn,2026-10-03 16:46:49,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Trout tongue steak,2026-10-03 16:47:55,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Back For More,2026-10-03 16:49:57,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Into the Woods,2026-10-03 16:52:18,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,40,Saucerhead,2026-10-03 17:04:22,7a+/V7,7a+/V7,True,2,False,1,2,False,True,
+tension,30,Tunnel Music,2026-10-03 17:11:15,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,30,Dystopian Butter,2026-10-03 17:13:13,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,30,Thick Milk,2026-10-03 17:16:05,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,35,No More Runnin’,2026-10-03 17:21:54,5a/V1,5a/V1,True,1,False,1,1,False,True,
+tension,35,Space Between V1,2026-10-03 17:22:48,5b/V1,5b/V1,True,1,False,1,1,False,True,
+tension,35,Terra Nova,2026-10-03 17:24:54,5c/V2,5c/V2,True,1,False,1,1,False,True,
+tension,35,Space Between V4,2026-10-03 17:26:11,6b/V4,6b/V4,True,2,False,1,2,False,True,"lol one beta work, the other hard af"
+tension,35,Air Zermatt,2026-10-03 17:35:16,7b+/V8,7b+/V8,False,1,False,1,1,False,True,awesome
+tension,40,SPIRAL,2026-10-03 17:47:18,5c/V2,6a/V3,False,1,False,1,1,False,True,
+tension,40,pink countach,2026-10-03 17:54:43,7a+/V7,7a+/V7,False,1,False,1,1,False,True,
+tension,40,dig this,2026-10-03 18:01:42,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,40,Came to Crimp,2026-10-05 00:00:00,nan,7b+/V8,False,1,False,1,1,False,False,nan
+tension,40,Pink Floyd,2026-10-05 00:00:00,nan,7b+/V8,False,1,False,1,1,False,False,nan
+tension,40,Street Cat,2026-10-05 00:00:00,nan,7b+/V8,False,1,False,1,1,False,False,nan
+tension,40,Blue Man Group,2026-10-05 00:00:00,nan,7b+/V8,False,2,False,1,2,False,False,nan
+tension,40,role model,2026-10-05 00:00:00,nan,7b+/V8,False,2,False,1,2,False,False,nan
+tension,40,semifinalist,2026-10-05 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Flubber,2026-10-05 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,dropped as a child,2026-10-05 00:00:00,nan,7b/V8,False,2,False,1,2,False,False,nan
+tension,40,Rubbish,2026-10-05 18:27:18,6a/V3,5b/V1,False,1,False,1,1,False,True,
+tension,40,Big move warmup,2026-10-05 18:27:59,6a+/V3,5b/V1,False,1,False,1,1,False,True,
+tension,40,V-Fun,2026-10-05 18:29:39,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,Charmery,2026-10-05 18:31:19,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,What If I,2026-10-05 18:32:24,6a/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,ibeam,2026-10-05 18:38:23,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,40,Underclinging 2,2026-10-05 18:41:54,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,40,Captain Jack Sparrow,2026-10-05 18:46:38,7b/V8,7b/V8,False,1,False,2,3,True,True,
+tension,40,dr heitmann,2026-10-05 19:05:05,7b/V8,7b/V8,False,2,False,1,2,False,True,
+tension,40,jj4,2026-10-05 19:37:48,7b/V8,7b+/V8,False,2,False,1,2,False,True,
+tension,40,smell the salts,2026-10-05 20:13:55,7b+/V8,7b+/V8,False,2,False,1,2,False,True,"honestly, everything except the last move is at most 7b, but for me (non reachy) the last move was the hardest"
+tension,40,Peace be with you,2026-10-05 20:26:05,7b/V8,7b+/V8,False,2,False,1,2,False,True,
+tension,40,semifinalist,2026-10-07 00:00:00,nan,7c/V9,False,1,False,2,2,True,False,nan
+tension,40,Köttbullar,2026-10-07 18:32:51,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,40,Switcharoo,2026-10-07 18:33:49,4c/V0,5a/V1,False,1,False,1,1,False,True,
+tension,40,A v1 a Day Keeps the Inflammation Away,2026-10-07 18:34:45,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,Shadow Problem #98,2026-10-07 18:38:05,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,Vunito,2026-10-07 18:38:57,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,A classic jug haul!,2026-10-07 18:39:57,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,warmmm,2026-10-07 18:41:12,6b/V4,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Momentum Transfer,2026-10-07 18:42:45,6b/V4,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Sammich's Warm Up Series: 4,2026-10-07 18:43:56,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Wild Wild East,2026-10-07 18:47:32,6c+/V5,6c/V5,False,2,False,1,2,False,True,"top match hard, really focus on tiny foot"
+tension,40,puff puff piss,2026-10-07 18:50:16,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,40,SL.UT,2026-10-07 18:54:22,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,40,Hello Climber,2026-10-07 19:03:40,7b/V8,7a+/V7,False,2,False,1,2,False,True,
+tension,40,everyone is looking,2026-10-07 19:07:31,7a+/V7,7a+/V7,False,1,False,1,1,False,True,
+tension,40,bike–lock,2026-10-07 19:17:55,7b/V8,7b/V8,False,2,False,1,2,False,True,
+tension,40,Can I get a bump,2026-10-07 19:34:00,7b/V8,7b/V8,False,2,False,1,2,False,True,
+tension,45,Purple Peach,2026-10-07 19:43:36,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,45,The Where,2026-10-07 19:47:16,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,45,ladder1,2026-10-07 19:48:38,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,45,A Bucket of Flowers,2026-10-07 20:02:17,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Woody too Shoes,2026-10-12 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,Squiggology,2026-10-12 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Spoonman,2026-10-12 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Local Tensionz,2026-10-12 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Asset Forfeiture,2026-10-12 00:00:00,nan,7c+/V10,False,2,False,1,2,False,False,nan
+tension,40,semifinalist,2026-10-12 00:00:00,nan,7c/V9,False,1,False,3,3,True,False,nan
+tension,40,Hole in the Sky,2026-10-12 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,35,Marshmallow Dragon,2026-10-12 18:33:39,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,35,Frictionless,2026-10-12 18:34:36,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,35,New Gold,2026-10-12 18:36:10,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,35,I Won’t Sleep Tonight,2026-10-12 18:37:24,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,35,Future Classic,2026-10-12 18:38:22,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,35,Graveyard Lullabies,2026-10-12 18:39:39,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,35,Footprints,2026-10-12 18:41:38,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,35,Is There a Dawg in Here?,2026-10-12 18:43:51,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,35,Brainwash,2026-10-12 18:44:47,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,35,Lost Glove,2026-10-12 18:45:52,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,35,Had It Coming,2026-10-12 18:47:17,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,35,Keep It Lo,2026-10-12 18:47:59,6a+/V3,6a+/V3,True,1,False,1,1,False,True,
+tension,35,Tunnel Music,2026-10-12 18:52:46,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,35,Bring The Ruckus,2026-10-12 18:54:26,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,35,Authorized,2026-10-12 18:55:47,6b/V4,6b/V4,True,1,False,1,1,False,True,
+tension,35,Bold move Cotton,2026-10-12 18:58:09,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,35,I need more coffee,2026-10-12 19:00:26,7a/V6,7a/V6,True,1,False,1,1,False,True,
+tension,40,not a move,2026-10-12 19:02:39,6c+/V5,6c+/V5,True,1,False,2,3,True,True,
+tension,40,Menace,2026-10-12 19:08:04,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,40,first class,2026-10-12 19:12:51,7b/V8,7b/V8,False,2,False,1,2,False,True,
+tension,40,Sir Eliot,2026-10-12 19:53:38,7a/V6,7a/V6,False,2,False,1,2,False,True,
+tension,40,nullkommaneun,2026-10-12 20:07:22,7a/V6,7a/V6,False,2,False,1,2,False,True,
+tension,40,Japanese Sunburn,2026-10-12 20:21:16,7c/V9,7c/V9,False,2,False,1,2,False,True,
+tension,40,Twoit,2026-10-12 20:33:19,7b+/V8,7b+/V8,False,2,False,1,2,False,True,
+tension,40,crank that,2026-10-14 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,semifinalist,2026-10-14 00:00:00,nan,7c/V9,False,1,False,4,4,True,False,nan
+tension,40,crimpsito soft,2026-10-14 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,40,gas guzzler,2026-10-14 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,"$2,874.00 CAD",2026-10-14 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,40,Flashdance,2026-10-14 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,Flubber,2026-10-14 00:00:00,nan,7b/V8,False,1,False,2,2,True,False,nan
+tension,40,Red Miso,2026-10-14 00:00:00,nan,8a/V11,True,1,False,1,1,False,False,nan
+tension,45,Bod Light,2026-10-14 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,45,Japanese Sunburn,2026-10-14 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Sammich's Warm Up Series: 6,2026-10-14 18:33:15,4b/V0,4b/V0,False,1,False,1,1,False,True,
+tension,40,Undercut First Measure Later,2026-10-14 18:34:04,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Even yiqiu can do it,2026-10-14 18:35:04,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,Slow Horses,2026-10-14 18:36:24,4c/V0,4c/V0,False,1,False,1,1,False,True,
+tension,40,Hero’s First Ascent,2026-10-14 18:38:49,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,40,Annie’s Frankenstein Toe,2026-10-14 18:41:33,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,A Summer Special,2026-10-14 18:42:17,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Maggot,2026-10-14 18:45:08,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,40,Ekiben,2026-10-14 18:46:43,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Purple Platypus,2026-10-14 18:52:39,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,@cinnamonrollbicep,2026-10-14 18:53:40,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,40,Woody too Shoes,2026-10-14 19:05:42,7b/V8,7b/V8,False,1,False,2,2,True,True,
+tension,45,Max Repel,2026-10-14 20:05:23,7b+/V8,7b+/V8,False,3,False,1,3,False,True,
+tension,45,Æ Æ Æ,2026-10-14 20:18:17,7c/V9,7c/V9,False,2,False,1,2,False,True,
+tension,40,sorry mom,2026-10-21 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,gas guzzler,2026-10-21 00:00:00,nan,7b/V8,False,1,False,2,2,True,False,nan
+tension,45,Used,2026-10-21 00:00:00,nan,7c/V9,True,1,False,1,1,False,False,nan
+tension,50,big ol balls in my throat,2026-10-21 00:00:00,nan,7b+/V8,False,1,False,1,1,False,False,nan
+tension,50,Crystallized Poetry,2026-10-21 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,semifinalist,2026-10-21 00:00:00,nan,7c/V9,False,1,False,5,5,True,False,nan
+tension,40,Starship,2026-10-21 00:00:00,nan,7b+/V8,False,1,False,1,1,False,False,nan
+tension,40,Whey Isolate,2026-10-21 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,50,The Thief's Downfall,2026-10-21 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,50,The Difference,2026-10-21 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,50,Ocean Eyes,2026-10-21 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Posterity,2026-10-21 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Flubber,2026-10-21 00:00:00,nan,7b/V8,False,1,False,3,3,True,False,nan
+tension,40,punt-o-rama,2026-10-21 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Baby I’ve Got Your Money,2026-10-21 18:15:25,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Dumbo Wumbo,2026-10-21 18:16:55,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Mauricio’s Got a Problem,2026-10-21 18:18:21,4a/V0,4a/V0,False,1,False,1,1,False,True,
+tension,40,Not All Bad,2026-10-21 18:22:04,5a/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,Huckadoosledaisy,2026-10-21 18:24:22,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,El Hefe,2026-10-21 18:26:12,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,Green Acres,2026-10-21 18:29:01,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,Sammich's Warm Up Series: 2,2026-10-21 18:32:52,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,finger buckets,2026-10-21 18:37:19,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Dorito Physique,2026-10-21 18:41:47,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,The Lizard Wizard,2026-10-21 18:47:33,6a/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Unthink,2026-10-21 18:53:56,7b/V8,7b/V8,False,1,False,1,1,False,True,
+tension,40,crank that,2026-10-21 19:08:21,7b/V8,7b/V8,False,1,False,2,2,True,True,
+tension,50,Big Iron,2026-10-21 20:20:52,7a+/V7,7a+/V7,True,3,False,2,5,True,True,
+tension,40,All for the Best,2026-10-24 00:00:00,nan,6c+/V5,True,1,False,1,1,False,False,nan
+tension,45,Bod Light,2026-10-24 00:00:00,nan,7c/V9,False,1,False,2,2,True,False,nan
+tension,45,Used,2026-10-24 00:00:00,nan,7c/V9,True,1,False,2,2,True,False,nan
+tension,40,Starting The Day,2026-10-24 18:55:33,4a/V0,5b/V1,False,2,False,1,2,False,True,
+tension,40,can you hang,2026-10-24 18:57:00,6a/V3,6a/V3,True,1,False,3,3,True,True,
+tension,40,Sammich's Warm Up Series: 5,2026-10-24 18:58:32,6a/V3,6a/V3,False,1,False,2,2,True,True,
+tension,40,pinch pinch,2026-10-24 19:01:25,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,G Warmy,2026-10-24 19:02:11,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,The Minsoo Twist,2026-10-24 19:03:42,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,laddering,2026-10-24 19:04:38,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,devil in the details,2026-10-24 19:07:20,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,moonboard 2017 set,2026-10-24 19:09:52,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,IRREGARDLESS,2026-10-24 19:10:35,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Equivalency,2026-10-24 19:16:56,6c+/V5,6c+/V5,True,1,False,1,1,False,True,
+tension,40,Big Wheel,2026-10-24 19:18:03,6c/V5,6c/V5,True,1,False,2,2,True,True,
+tension,45,Authorized,2026-10-24 19:37:13,6b+/V4,6b+/V4,True,1,False,1,1,False,True,
+tension,45,slide the show,2026-10-24 19:55:18,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,50,slide the show,2026-10-24 20:11:47,7b/V8,7b/V8,False,1,False,1,1,False,True,
+tension,40,High Contrast,2026-10-26 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,40,unearthed,2026-10-26 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Barf Direct (Eliminate),2026-10-26 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,famous,2026-10-26 00:00:00,nan,6a/V3,False,1,False,1,1,False,False,nan
+tension,40,Vino Bandit,2026-10-26 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,40,Local Tensionz,2026-10-26 00:00:00,nan,7c/V9,False,2,False,2,3,True,False,nan
+tension,40,"$2,874.00 CAD",2026-10-26 00:00:00,nan,7c+/V10,False,1,False,2,2,True,False,nan
+tension,40,short-shortcut shark,2026-10-26 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,sorry mom,2026-10-26 00:00:00,nan,7c/V9,False,1,False,2,2,True,False,nan
+tension,40,I'm going,2026-10-26 18:48:38,4a/V0,5b/V1,False,2,False,1,2,False,True,
+tension,40,Dingle Berry,2026-10-26 18:50:37,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,Hot Stones,2026-10-26 18:51:35,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,come along,2026-10-26 18:55:48,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,nah yea nah yea nah yea,2026-10-26 18:56:30,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Nibblin' Bastards,2026-10-26 19:03:52,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Botz & Kotes,2026-10-26 19:09:27,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,40,til henrik,2026-10-26 19:13:33,4a/V0,6c/V5,False,1,False,1,1,False,True,
+tension,40,Rip the Seam,2026-10-26 19:16:37,7a/V6,7a/V6,True,1,False,2,2,True,True,
+tension,40,Truly a Classic,2026-10-26 19:22:54,7a/V6,7a/V6,False,1,False,1,1,False,True,
+tension,40,gas guzzler,2026-10-26 19:31:22,7b/V8,7b/V8,False,1,False,3,3,True,True,
+tension,40,Bass Down the Block,2026-10-26 19:46:15,7b/V8,7b/V8,False,2,False,1,2,False,True,
+tension,40,Japanese Sunburn,2026-10-26 20:05:56,7c/V9,7c/V9,False,1,False,2,3,True,True,
+tension,40,Troppin Dops,2026-10-26 20:38:25,7b/V8,7b+/V8,False,1,False,1,1,False,True,awesome! but not 7c
+tension,40,Growth,2026-11-04 00:00:00,nan,7a+/V7,True,1,False,1,1,False,False,nan
+tension,40,Local Tensionz,2026-11-04 00:00:00,nan,7c/V9,False,1,False,3,4,True,False,nan
+tension,40,Goat Simulator,2026-11-04 00:00:00,nan,7a/V6,False,2,False,1,2,False,False,nan
+tension,40,Coffee Cat,2026-11-04 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,40,contributions,2026-11-04 18:03:06,4a/V0,5b/V1,False,2,False,1,2,False,True,
+tension,40,Circle of Healing,2026-11-04 18:04:40,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,kid3,2026-11-04 18:05:30,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,almost a banana,2026-11-04 18:07:46,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,Campbell’s Chunky,2026-11-04 18:09:50,4a/V0,6a/V3,False,1,False,1,1,False,True,
+tension,40,le facile,2026-11-04 18:11:07,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Master Manipulator,2026-11-04 18:12:35,6b+/V4,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Same Same But Different,2026-11-04 18:13:26,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,I Hear Voices,2026-11-04 18:31:50,7a+/V7,7a+/V7,True,2,False,1,2,False,True,
+tension,40,M.O.M.S. Against Bumping,2026-11-04 20:21:37,7b/V8,7b/V8,False,1,False,1,1,False,True,cool boulder
+tension,50,yogurt bowl munchie,2026-11-09 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,50,Ocean Eyes,2026-11-09 00:00:00,nan,7c/V9,False,1,False,2,2,True,False,nan
+tension,50,artifact,2026-11-09 00:00:00,nan,7b+/V8,False,1,False,1,1,False,False,nan
+tension,50,Bosco’s revenge,2026-11-09 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,50,droolin,2026-11-09 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,nob1,2026-11-09 18:35:53,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,lynn 2,2026-11-09 18:38:53,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,Landslide,2026-11-09 18:42:58,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,Chicken nugget dreamland,2026-11-09 18:47:11,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Blue Bicycles,2026-11-09 18:52:22,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Art Nouveau,2026-11-09 18:53:35,6b/V4,6a+/V3,False,1,False,1,1,False,True,
+tension,40,the misplacing,2026-11-09 18:56:11,6c/V5,6b+/V4,False,1,False,1,1,False,True,
+tension,50,Crew,2026-11-09 18:59:48,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,50,Shoulder Rust,2026-11-09 19:03:05,5a/V1,5a/V1,False,1,False,1,1,False,True,
+tension,50,The Where,2026-11-09 19:04:48,7a+/V7,7a+/V7,False,1,False,1,1,False,True,
+tension,50,erocktile disfunction,2026-11-09 19:37:28,7b+/V8,7b+/V8,False,1,False,1,1,False,True,
+tension,50,Everybody’s lookin’ for somethin’,2026-11-09 19:51:05,7b+/V8,7b+/V8,False,1,False,1,1,False,True,
+tension,50,big ol balls in my throat,2026-11-09 20:29:13,7b+/V8,7b+/V8,False,3,False,2,4,True,True,
+tension,40,94.5,2026-11-11 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,40,spark plug,2026-11-11 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Down Bad,2026-11-11 00:00:00,nan,7c/V9,True,1,False,2,2,True,False,nan
+tension,40,Kobayashi Maru,2026-11-11 18:32:37,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,Road Trip,2026-11-11 18:33:55,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,Oowalie,2026-11-11 18:35:24,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,Good Warmup #Ni,2026-11-11 18:36:38,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,Backyard Bobcat,2026-11-11 18:38:03,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Sammich's Warm Up Series: 1,2026-11-11 18:40:11,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Throw It Up,2026-11-11 18:41:02,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Sweeter Cheese Curds,2026-11-11 18:43:54,6c/V5,6b+/V4,False,1,False,1,1,False,True,
+tension,40,A Plan for All Seasons,2026-11-11 18:45:09,6c/V5,6b+/V4,False,1,False,1,1,False,True,
+tension,40,Busy such,2026-11-11 18:47:18,7a/V6,6c+/V5,False,1,False,1,1,False,True,
+tension,40,side that pull,2026-11-11 18:51:10,6c/V5,7a/V6,False,1,False,1,1,False,True,
+tension,40,Alone in Algonquin,2026-11-11 18:54:15,7a+/V7,7a/V6,False,1,False,1,1,False,True,
+tension,40,never climbed harder than v9,2026-11-11 18:56:12,7a/V6,7a+/V7,False,1,False,1,1,False,True,
+tension,40,That Virgin Mary,2026-11-11 19:55:42,7b/V8,7b+/V8,False,3,False,1,3,False,True,
+tension,45,spark plug,2026-11-16 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,nights like this,2026-11-16 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,45,M.O.M.S. Against Bumping,2026-11-16 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Underclunging,2026-11-16 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,40,Dark Saber,2026-11-16 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,Simply wood,2026-11-16 00:00:00,nan,7c+/V10,False,1,False,1,1,False,False,nan
+tension,45,Softadoodledoo,2026-11-16 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,30,Follow Trends As A Hobby,2026-11-16 18:40:34,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,30,Hero’s Flow Journey,2026-11-16 18:42:49,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,30,Pizza XXL,2026-11-16 18:44:14,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,Cookie Dough,2026-11-16 18:46:54,4a/V0,6b+/V4,False,1,False,1,1,False,True,
+tension,40,Hollows,2026-11-16 18:49:24,5a/V1,6c/V5,False,1,False,1,1,False,True,
+tension,40,test piece circuit,2026-11-16 18:53:06,4a/V0,6c/V5,False,2,False,1,2,False,True,
+tension,40,reeling it in,2026-11-16 18:56:12,6c+/V5,7a/V6,False,1,False,1,1,False,True,
+tension,50,Write This Way,2026-11-16 20:29:17,6a/V3,6a/V3,True,1,False,1,1,False,True,
+tension,40,Swine’s Darkness,2026-11-16 20:55:52,7a+/V7,7a+/V7,True,3,False,1,3,False,True,
+tension,40,days of heaven at the charles,2026-11-18 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,Asset Forfeiture,2026-11-18 00:00:00,nan,7c+/V10,False,1,False,2,3,True,False,nan
+tension,40,Papito de asada,2026-11-18 00:00:00,nan,7b+/V8,True,1,False,3,4,True,False,nan
+tension,40,granola gal 4,2026-11-18 18:58:53,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,i will not chew that onion,2026-11-18 18:59:50,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,vOoom,2026-11-18 19:02:16,4a/V0,5b/V1,False,2,False,1,2,False,True,
+tension,40,robot voice box,2026-11-18 19:02:36,4a/V0,5c/V2,False,3,False,1,3,False,True,
+tension,40,Fireball!,2026-11-18 19:04:02,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Regeneration,2026-11-18 19:04:40,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Pillow Fight,2026-11-18 19:06:12,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Why Can’t I Touch It?,2026-11-18 19:10:33,7a/V6,6c+/V5,False,1,False,1,1,False,True,
+tension,40,International H.O.P.,2026-11-18 19:12:18,6c+/V5,6c/V5,False,1,False,1,1,False,True,
+tension,40,It Was a Dark and Stormy Night,2026-11-18 19:15:21,7a+/V7,7a/V6,False,1,False,1,1,False,True,
+tension,40,Thinner,2026-11-18 19:19:35,6c+/V5,7a+/V7,False,1,False,1,1,False,True,
+tension,40,dopey,2026-11-18 20:23:44,7b/V8,7b/V8,False,2,False,1,2,False,True,
+tension,40,Starship,2026-11-18 20:35:50,7b+/V8,7b+/V8,False,1,False,2,2,True,True,
+tension,40,Squiggology,2026-11-23 00:00:00,nan,7c/V9,False,1,False,2,2,True,False,nan
+tension,40,Dark Saber,2026-11-23 00:00:00,nan,7b/V8,False,1,False,2,2,True,False,nan
+tension,40,Iced Out Necklace,2026-11-23 00:00:00,nan,7c/V9,False,1,False,1,1,False,False,nan
+tension,40,DH warm up 2,2026-11-23 18:43:41,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,my b 01,2026-11-23 18:45:00,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,Country Squire,2026-11-23 18:45:57,4a/V0,5c/V2,False,1,False,1,1,False,True,
+tension,40,Anti-plan,2026-11-23 18:47:01,4a/V0,5c/V2,False,1,False,1,1,False,True,
+tension,40,Perfect Pizza 🍕 Slice,2026-11-23 18:48:20,4a/V0,6a/V3,False,1,False,1,1,False,True,
+tension,40,Loose Footie,2026-11-23 18:49:42,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,40,Welcome to miguel moura v2,2026-11-23 18:51:25,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,karking hell,2026-11-23 18:52:51,4a/V0,6a+/V3,False,1,False,1,1,False,True,
+tension,40,Luka vegano,2026-11-23 18:54:31,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,Fruit by the Foot,2026-11-23 18:56:19,4a/V0,6b/V4,False,1,False,1,1,False,True,
+tension,40,Bienvenue au TB2,2026-11-23 18:57:59,4a/V0,6b+/V4,False,1,False,1,1,False,True,
+tension,40,Giga Threat,2026-11-23 19:01:05,5c/V2,6b+/V4,False,1,False,1,1,False,True,
+tension,40,crimpy days,2026-11-23 19:02:36,6a/V3,6c/V5,False,1,False,1,1,False,True,
+tension,40,Meet at the Corner,2026-11-23 19:05:05,6b+/V4,6c+/V5,False,1,False,1,1,False,True,
+tension,40,sloper manifestations,2026-11-23 19:13:26,6c/V5,6c+/V5,False,1,False,1,1,False,True,
+tension,40,Maxamoose,2026-11-23 19:17:15,7a+/V7,7a+/V7,False,1,False,1,1,False,True,
+tension,55,It’s A Mid-West Alcohol,2026-11-23 20:23:20,6c/V5,6c/V5,True,1,False,1,1,False,True,
+tension,40,Underclunging,2026-11-30 00:00:00,nan,7c+/V10,False,1,False,2,2,True,False,nan
+tension,40,Darth Maul's Lower Half,2026-11-30 00:00:00,nan,7b/V8,True,1,False,1,1,False,False,nan
+tension,40,towel basket,2026-11-30 00:00:00,nan,7b/V8,False,2,False,1,2,False,False,nan
+tension,40,Iced Out Necklace,2026-11-30 00:00:00,nan,7c/V9,False,2,False,2,3,True,False,nan
+tension,40,Peckerhead,2026-11-30 00:00:00,nan,7a/V6,False,1,False,1,1,False,False,nan
+tension,40,kyle wasn’t here,2026-11-30 00:00:00,nan,7b+/V8,False,1,False,1,1,False,False,nan
+tension,40,ausländer,2026-11-30 00:00:00,nan,6b+/V4,False,1,False,1,1,False,False,nan
+tension,40,biscuits and gravy,2026-11-30 00:00:00,nan,7b/V8,False,1,False,1,1,False,False,nan
+tension,40,clockwork compass,2026-11-30 18:55:23,5b/V1,5b/V1,False,1,False,1,1,False,True,
+tension,40,Feet Last,2026-11-30 18:56:32,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,40,propa warmup,2026-11-30 18:57:53,5c/V2,5c/V2,False,1,False,1,1,False,True,
+tension,40,HBC_pre_16,2026-11-30 18:58:55,4a/V0,5c/V2,False,1,False,1,1,False,True,
+tension,40,V is good,2026-11-30 18:59:59,4a/V0,6a/V3,False,1,False,1,1,False,True,
+tension,40,Remco Bloc A ext,2026-11-30 19:02:05,4a/V0,6a+/V3,False,1,False,1,1,False,True,
+tension,40,legends die quick,2026-11-30 19:03:12,6a+/V3,6a+/V3,False,1,False,1,1,False,True,
+tension,40,to the left! take it back now y’all!,2026-11-30 19:05:37,6b/V4,6b/V4,False,1,False,1,1,False,True,
+tension,40,El Boulder del tension,2026-11-30 19:06:38,4a/V0,6b/V4,False,1,False,1,1,False,True,
+tension,40,Chill Out,2026-11-30 19:11:02,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,40,LUMA 05,2026-11-30 19:14:09,7a/V6,6c+/V5,False,1,False,1,1,False,True,
+tension,40,purity ring,2026-11-30 19:19:31,6c+/V5,7a+/V7,False,1,False,1,1,False,True,
+tension,40,City Blues,2026-11-30 19:24:16,7a/V6,7a+/V7,False,1,False,1,1,False,True,
+tension,40,Corn Dog Kyle,2026-11-30 19:36:27,6c+/V5,7a+/V7,False,1,False,1,1,False,True,
+tension,40,Remember to Breathe,2026-11-30 20:37:13,7b/V8,7b/V8,False,3,False,1,3,False,True,
+tension,35,Kick Flip,2026-12-07 00:00:00,nan,6c+/V5,False,1,False,1,1,False,False,nan
+tension,35,silver,2026-12-07 18:46:10,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,35,arrested,2026-12-07 18:47:02,4a/V0,5b/V1,False,1,False,1,1,False,True,I want to see beta for top
+tension,35,Blooming,2026-12-07 18:48:16,4a/V0,5b/V1,False,1,False,1,1,False,True,
+tension,35,Warm Up Abomination,2026-12-07 18:49:47,4a/V0,5c/V2,False,1,False,1,1,False,True,
+tension,35,Doorway Drug,2026-12-07 18:51:00,4a/V0,6a/V3,False,1,False,1,1,False,True,
+tension,35,Pretzel Dog,2026-12-07 18:53:27,6a/V3,6a/V3,False,1,False,1,1,False,True,
+tension,35,jugly,2026-12-07 18:55:30,4a/V0,6a+/V3,False,1,False,1,1,False,True,
+tension,35,Dingle Berries,2026-12-07 18:56:20,6c/V5,6b/V4,False,1,False,1,1,False,True,
+tension,35,font trainer,2026-12-07 18:59:10,7a/V6,6b+/V4,False,1,False,1,1,False,True,
+tension,35,Fresno Falconss,2026-12-07 19:02:29,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,35,Clock It 🤏🤏,2026-12-07 19:07:52,6c/V5,6c/V5,False,1,False,1,1,False,True,
+tension,40,Rotator Chuff,2026-12-07 19:11:29,7a+/V7,7a+/V7,False,1,False,1,1,False,True,
+tension,40,Baked Honey Comb Cake,2026-12-07 19:26:21,7b/V8,7b/V8,False,1,False,1,1,False,True,
+tension,45,Tunnel Music,2026-12-07 19:37:20,7b/V8,7b/V8,True,1,False,1,1,False,True,
+tension,50,Heritance,2026-12-07 20:27:24,7b+/V8,7b+/V8,True,3,False,1,3,False,True,
+tension,40,Iced Out Necklace,2026-12-12 00:00:00,nan,7c/V9,False,1,False,3,4,True,False,nan
